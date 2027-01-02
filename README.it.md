@@ -141,7 +141,7 @@ Non è la versione del telefono allargata. Su tablet il testo e il pannello di s
 | Report dell'anno | | | ✓ | ✓ |
 | Nominare admin e azzerare i dati di un Life | | | | ✓ |
 
-Una persona può essere **membro di un Life e leader di un altro**: i poteri valgono solo nel gruppo che guida.
+Una persona può essere **membro di un Life e leader di un altro**: i poteri valgono solo nel gruppo che guida. Chi si prepara a guidare può essere **leader in formazione**: aggiunge persone e avvia i piani del suo gruppo, ma non vede chi legge e chi è indietro.
 
 **Inizio.** Prima le cose da fare, poi le azioni più usate e l'andamento della lettura.
 
@@ -180,7 +180,7 @@ flowchart LR
   F --> A
 ```
 
-**In numeri:** circa 11.900 righe di TypeScript · 43 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 113 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
+**In numeri:** circa 11.900 righe di TypeScript · 44 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 117 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
 
 📐 **[Le decisioni di ingegneria](docs/ingegneria.md)**: i problemi incontrati, le alternative, cosa ho scelto e cosa è costato.
 

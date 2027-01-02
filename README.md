@@ -141,7 +141,7 @@ It is not a stretched phone screen. On tablets the text and the study panel sit 
 | Yearly report | | | ✓ | ✓ |
 | Appoint admins and reset a Life's data | | | | ✓ |
 
-Someone can be a **member of one Life and the leader of another**: their powers apply only in the group they lead.
+Someone can be a **member of one Life and the leader of another**: their powers apply only in the group they lead. Someone preparing to lead can be a **leader in training**: they add people and start plans for their group, but can't see who reads or who is behind.
 
 **Home.** First what needs doing, then the most common actions and how reading is going.
 
@@ -180,7 +180,7 @@ flowchart LR
   F --> A
 ```
 
-**In numbers:** about 11,900 lines of TypeScript · 43 database schema changes · over 400 checks on permissions and rules · 113 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
+**In numbers:** about 11,900 lines of TypeScript · 44 database schema changes · over 400 checks on permissions and rules · 117 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
 
 📐 **[Engineering decisions](docs/engineering.md)**: the problems, the alternatives, what I chose and what it cost.
 
