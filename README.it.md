@@ -32,7 +32,7 @@ Leggere la Bibbia da soli è difficile: si parte con entusiasmo e dopo due setti
 Da qui vengono quattro idee che guidano ogni scelta:
 
 1. **Insieme.** Il gruppo legge lo stesso brano nello stesso giorno.
-2. **Un passo al giorno.** Appena apri l'app vedi una cosa sola: la lettura di oggi, con i minuti che servono.
+2. **Un passo al giorno.** Appena apri l'app vedi cosa leggere oggi, piano per piano. Un tocco e sei nel testo.
 3. **Chi resta indietro si incoraggia.** Si può sempre recuperare, il timbro si prende anche in ritardo e nessun obiettivo premia chi salta.
 4. **Capire, non solo spuntare.** Contesto, domande e testo originale stanno accanto al brano.
 
@@ -44,18 +44,18 @@ Ho ideato il progetto e l'ho guidato dalla prima idea alla pubblicazione: regole
 
 ## Leggere ogni giorno
 
-| Oggi | La lettura con i commenti | Un versetto |
+| Oggi | Il giorno del piano | La lettura |
 |:---:|:---:|:---:|
-| <img src="docs/images/oggi.jpg" alt="Pagina Oggi con la lettura del giorno" width="250"> | <img src="docs/images/giorno.jpg" alt="Lettura del giorno con i commenti del gruppo" width="250"> | <img src="docs/images/versetto.jpg" alt="Strumenti su un versetto: colori, nota, salva, copia, confronta" width="250"> |
+| <img src="docs/images/oggi.jpg" alt="Pagina Oggi: ogni piano con i brani e i commenti" width="250"> | <img src="docs/images/giorno.jpg" alt="Giorno di un piano con amici: giorni in fila, chi partecipa e cosa si legge" width="250"> | <img src="docs/images/lettura.jpg" alt="Genesi 4 a tutto schermo" width="250"> |
+| **I commenti del gruppo** | **La fine del piano** | **Un versetto** |
+| <img src="docs/images/commenti.jpg" alt="Commenti del gruppo sotto la lettura" width="250"> | <img src="docs/images/fine-lettura.jpg" alt="Lo Yous festeggia la fine del piano con il timbro e gli obiettivi" width="250"> | <img src="docs/images/versetto.jpg" alt="Strumenti su un versetto: colori, nota, salva, copia, confronta" width="250"> |
 
-| Solo i versetti di oggi | La fine della lettura |
-|:---:|:---:|
-| <img src="docs/images/lettura-breve.jpg" alt="Lettura di Marco 2:1-12 con i soli versetti del giorno" width="250"> | <img src="docs/images/fine-lettura.jpg" alt="Lo Yous festeggia la fine del piano con il timbro e gli obiettivi nuovi" width="250"> |
-
-- **Oggi** mostra la lettura del giorno, il tempo che serve e i giorni di fila.
-- **Le frecce seguono il piano.** Se oggi si legge 1 Pietro 2, poi Matteo 14:28-33, un tocco porta da un brano all'altro. Di ogni brano si vedono solo i versetti previsti, e il capitolo intero resta a un tocco. I brani finiti restano segnati come letti: se ti fermi a metà, riprendi da dove eri, anche da un altro dispositivo.
-- **In fondo alla lettura** il giorno si segna da solo come letto e Lo Yous festeggia: mostra timbri e obiettivi appena presi e, se sei indietro, propone il giorno da recuperare. Nei piani con altri, subito sotto ci sono i commenti del giorno.
-- Sotto ogni lettura si scrive un **commento**, si risponde e si reagisce con "Amen". Nei piani del Life lo vede solo il gruppo.
+- **Oggi** mostra ogni piano con la sua strada: i brani del giorno e, in fondo, i commenti. Si comincia da quello che si vuole e quello che è letto resta segnato.
+- **Una schermata alla volta.** Aperto il piano si scorre verso il basso: prima il giorno, poi un brano per schermata, poi i commenti, poi la fine. Arrivati in fondo a un brano si tira ancora e si passa al successivo.
+- **Solo i versetti del giorno.** Se oggi si legge Marco 2:1-12 si vedono quei versetti, e il capitolo intero resta a un tocco.
+- **Si riprende dal versetto.** Se ti fermi a metà, riparti da dove eri, anche da un altro dispositivo.
+- **Il giorno si completa insieme.** Nei piani con altri si chiude passando dai commenti del gruppo: leggerli fa parte della lettura, scrivere è libero. Alla fine Lo Yous festeggia, mostra timbri e obiettivi appena presi e propone il giorno da recuperare.
+- Dopo la lettura si scrive un **commento**, si risponde e si reagisce con "Amen". Nei piani del Life lo vede solo il gruppo.
 - Su ogni versetto si può **colorare, scrivere una nota, salvare, copiare o confrontare**. Note e colori li vede solo chi li scrive.
 - I **promemoria** arrivano all'ora scelta: al massimo tre al giorno e mai di notte.
 - Al primo accesso ognuno sceglie **il nome o il soprannome con cui farsi chiamare**; chi guida vede sempre anche nome e cognome.
@@ -77,7 +77,7 @@ Ci sono **45 piani già pronti per i gruppi**, 35 personali e uno per leggere tu
 | **Annuale** | Life, gruppo o da soli | Tutta la Bibbia in 365 giorni |
 | **Welcome** | Chi arriva per la prima volta | 5 giorni, con un link e senza account |
 
-Un piano si crea in quattro passi: con chi, quale, con che ritmo, da quando. Il giorno di inizio si sceglie sempre, anche da soli: oggi o più avanti. **Tutto il Life** lo avvia il leader e partecipano tutti: chi arriva a metà sceglie se partire dal giorno 1 o allinearsi agli altri. **Un gruppo** lo crea chiunque, invitando le persone che vuole dall'app o con un link, anche a piano iniziato. **Da solo** può iniziarlo chiunque in ogni momento. Si possono seguire tutti i piani che si vogliono insieme, da soli o con tutto il Life: per esempio l'annuale e un libro. Il leader può mettere in pausa ogni piano del Life.
+Un piano si crea in quattro passi: con chi, quale, con che ritmo, da quando. Il giorno di inizio si sceglie sempre, anche da soli: oggi o più avanti. **Tutto il Life** lo avvia il leader e partecipano tutti: chi arriva a metà sceglie se partire dal giorno 1 o allinearsi agli altri. **Un gruppo** lo crea chiunque, invitando le persone che vuole dall'app o con un link, anche a piano iniziato. **Da solo** può iniziarlo chiunque in ogni momento. Si possono seguire tutti i piani che si vogliono insieme, da soli o con tutto il Life: per esempio l'annuale e un libro. I piani del Life seguono il calendario, così si legge tutti lo stesso brano; con gli amici o da soli si può andare avanti quando si vuole. Il leader può mettere in pausa ogni piano del Life.
 
 **Normale o intenso.** Ognuno dei 45 piani ha due versioni. La schermata di scelta le mette a confronto: quanti giorni, quanti capitoli e minuti al giorno, la data di fine e il calendario. Il Pentateuco, per esempio, dura 90 giorni in versione normale e 50 in quella intensa. Con 18 piani intensi si legge tutta la Bibbia in 298 giorni.
 
@@ -128,13 +128,15 @@ Obiettivi e timbri sbloccano anche i pezzi per vestire il proprio **Lo Yous**: 6
 
 ## Tablet e computer
 
-Non è la versione del telefono allargata. Su tablet il testo e il pannello di studio stanno affiancati; su computer il menu passa a sinistra e le pagine usano due colonne.
+Non è la versione del telefono allargata. Su tablet il testo e il pannello di studio stanno affiancati; su computer il menu passa a sinistra e i piani di oggi stanno tutti in una schermata.
 
-| Tablet: leggere con l'ebraico accanto | Tablet: il pannello dei gruppi |
-|:---:|:---:|
-| <img src="docs/images/tablet-ebraico.jpg" alt="Genesi 1 su tablet con il testo ebraico" width="100%"> | <img src="docs/images/tablet-pannello.jpg" alt="I gruppi nel pannello su tablet" width="100%"> |
+| Tablet: la lettura del piano | Tablet: l'ebraico accanto | Tablet: il pannello dei gruppi |
+|:---:|:---:|:---:|
+| <img src="docs/images/tablet-lettura.jpg" alt="Lettura del piano su tablet" width="100%"> | <img src="docs/images/tablet-ebraico.jpg" alt="Genesi 1 su tablet con il testo ebraico" width="100%"> | <img src="docs/images/tablet-pannello.jpg" alt="I gruppi nel pannello su tablet" width="100%"> |
 
-<img src="docs/images/computer-oggi.jpg" alt="Pagina Oggi su computer" width="100%">
+<img src="docs/images/computer-oggi.jpg" alt="Pagina Oggi su computer, con i piani affiancati" width="100%">
+
+<img src="docs/images/computer-piano.jpg" alt="Giorno di un piano su computer, visto dal leader" width="100%">
 
 ## Chi guida: ruoli e pannello
 
@@ -156,6 +158,14 @@ Una persona può essere **membro di un Life e leader di un altro**: i poteri val
 **La scheda di ogni ragazzo.** Dal telefono il leader vede a che punto è nei piani del Life, corregge il nome, dà una password nuova a chi l'ha dimenticata, sceglie chi è in formazione e cancella un account creato per sbaglio.
 
 Vale solo per i ragazzi del suo Life. I piani personali non compaiono: restano privati anche per lui.
+
+</td></tr></table>
+
+<table><tr><td width="30%"><img src="docs/images/leader-piano.jpg" alt="Elenco di come stanno andando le persone in un piano" width="100%"></td><td valign="top">
+
+**Come stanno andando.** Dentro ogni piano del Life il leader apre l'elenco delle persone: quanti giorni hanno letto, chi ha letto oggi e chi è rimasto indietro, con chi ha più bisogno in cima. Supervisori e admin lo vedono per tutti i Life.
+
+Nei piani del Life i ragazzi vedono solo quanti hanno già letto, senza nomi: serve a incoraggiare, non a confrontarsi.
 
 </td></tr></table>
 
@@ -196,7 +206,7 @@ flowchart LR
   F --> A
 ```
 
-**In numeri:** circa 11.900 righe di TypeScript · 50 modifiche allo schema del database · oltre 500 controlli sui permessi e sulle regole · 121 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
+**In numeri:** circa 13.300 righe di TypeScript · 51 modifiche allo schema del database · oltre 500 controlli sui permessi e sulle regole · 126 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
 
 📐 **[Le decisioni di ingegneria](docs/ingegneria.md)**: i problemi incontrati, le alternative, cosa ho scelto e cosa è costato.
 

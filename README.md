@@ -32,7 +32,7 @@ Reading the Bible alone is hard: you start with enthusiasm and stop after two we
 Four ideas follow from that and guide every choice:
 
 1. **Together.** The group reads the same passage on the same day.
-2. **One step a day.** Open the app and you see one thing: today's reading and how many minutes it takes.
+2. **One step a day.** Open the app and you see what to read today, plan by plan. One tap and you are in the text.
 3. **Encourage whoever falls behind.** You can always catch up, late readers still earn the stamp, and no achievement rewards skipping.
 4. **Understand, don't just tick.** Context, questions and the original text sit next to the passage.
 
@@ -44,18 +44,18 @@ I came up with the project and led it from the first idea to release: product ru
 
 ## Reading every day
 
-| Today | The reading and its comments | A verse |
+| Today | A day of the plan | The reading |
 |:---:|:---:|:---:|
-| <img src="docs/images/oggi.jpg" alt="Today page with the daily reading" width="250"> | <img src="docs/images/giorno.jpg" alt="Daily reading with group comments" width="250"> | <img src="docs/images/versetto.jpg" alt="Verse tools: colours, note, save, copy, compare" width="250"> |
+| <img src="docs/images/oggi.jpg" alt="Today page: each plan with its passages and comments" width="250"> | <img src="docs/images/giorno.jpg" alt="A day of a plan with friends: days in a row, who takes part and what to read" width="250"> | <img src="docs/images/lettura.jpg" alt="Genesis 4 in full screen" width="250"> |
+| **The group's comments** | **The end of a plan** | **A verse** |
+| <img src="docs/images/commenti.jpg" alt="The group's comments after the reading" width="250"> | <img src="docs/images/fine-lettura.jpg" alt="Lo Yous celebrates the end of a plan with the stamp and achievements" width="250"> | <img src="docs/images/versetto.jpg" alt="Tools on a verse: colours, note, save, copy, compare" width="250"> |
 
-| Just today's verses | The end of the reading |
-|:---:|:---:|
-| <img src="docs/images/lettura-breve.jpg" alt="Reading Mark 2:1-12 with only the day's verses" width="250"> | <img src="docs/images/fine-lettura.jpg" alt="Lo Yous celebrates the end of a plan with the new stamp and achievements" width="250"> |
-
-- **Today** shows the daily reading, the time it takes and your streak.
-- **The arrows follow the plan.** If today is 1 Peter 2, then Matthew 14:28-33, one tap takes you from one passage to the next. You see only the verses set for the day, with the whole chapter one tap away. Finished passages stay marked as read: if you stop halfway, you pick up where you left off, even on another device.
-- **At the end of the reading** the day is marked as read and Lo Yous celebrates: it shows the stamps and achievements you just earned and, if you are behind, offers the day to catch up on. In shared plans, the day's comments are right below.
-- Under each reading people **comment**, reply and react with "Amen". In a Life plan, only the group sees it.
+- **Today** shows each plan with its own path: the day's passages and, at the end, the comments. Start with whichever you like; what you have read stays marked.
+- **One screen at a time.** Inside a plan you move downwards: first the day, then one passage per screen, then the comments, then the end. At the bottom of a passage, pull once more to reach the next one.
+- **Just the day's verses.** If today is Mark 2:1-12 you see those verses, with the whole chapter one tap away.
+- **Pick up at the verse.** Stop halfway and you start again where you were, even on another device.
+- **The day is completed together.** In shared plans it closes once you pass through the group's comments: reading them is part of the reading, writing is optional. At the end Lo Yous celebrates, shows the stamps and achievements you just earned and offers the day to catch up on.
+- After the reading people **comment**, reply and react with "Amen". In a Life plan, only the group sees it.
 - Any verse can be **highlighted, annotated, saved, copied or compared**. Notes and highlights are visible only to their author.
 - **Reminders** arrive at the time you choose: at most three a day, never at night.
 - On first login everyone picks **the name or nickname they go by**; leaders always see the full name too.
@@ -77,7 +77,7 @@ There are **45 ready-made group plans**, 35 personal ones and one that covers th
 | **Yearly** | Life, group or alone | The whole Bible in 365 days |
 | **Welcome** | First-time visitors | 5 days, through a link and without an account |
 
-Creating a plan takes four steps: with whom, which one, at what pace, starting when. You always choose the start day, even for a plan on your own: today or later. **The whole Life** is started by its leader and everyone takes part: anyone who joins halfway chooses whether to start from day 1 or catch up with the others. **A group** can be created by anyone, inviting whoever they like from the app or with a link, even after the plan has started. **Alone** is open to everyone at any time. You can follow as many plans at once as you like, alone or as a whole Life: the yearly plan and a book, for example. The leader can pause any of the Life's plans.
+Creating a plan takes four steps: with whom, which one, at what pace, starting when. You always choose the start day, even for a plan on your own: today or later. **The whole Life** is started by its leader and everyone takes part: anyone who joins halfway chooses whether to start from day 1 or catch up with the others. **A group** can be created by anyone, inviting whoever they like from the app or with a link, even after the plan has started. **Alone** is open to everyone at any time. You can follow as many plans at once as you like, alone or as a whole Life: the yearly plan and a book, for example. Life plans follow the calendar, so everyone reads the same passage; with friends or alone you can read ahead whenever you like. The leader can pause any of the Life's plans.
 
 **Normal or intense.** Each of the 45 plans comes in two versions. The choice screen compares them: how many days, how many chapters and minutes a day, the end date and the calendar. The Pentateuch, for example, takes 90 days in the normal version and 50 in the intense one. With 18 intense plans you read the whole Bible in 298 days.
 
@@ -128,13 +128,15 @@ Achievements and stamps also unlock pieces to dress up your own **Lo Yous**: 67 
 
 ## Tablet and desktop
 
-It is not a stretched phone screen. On tablets the text and the study panel sit side by side; on desktop the menu moves to the left and pages use two columns.
+It is not a stretched phone screen. On tablets the text and the study panel sit side by side; on desktop the menu moves to the left and all of today's plans fit on one screen.
 
-| Tablet: reading next to the Hebrew | Tablet: groups in the panel |
-|:---:|:---:|
-| <img src="docs/images/tablet-ebraico.jpg" alt="Genesis 1 on a tablet with the Hebrew text" width="100%"> | <img src="docs/images/tablet-pannello.jpg" alt="Groups in the panel on a tablet" width="100%"> |
+| Tablet: reading a plan | Tablet: the Hebrew alongside | Tablet: groups in the panel |
+|:---:|:---:|:---:|
+| <img src="docs/images/tablet-lettura.jpg" alt="Reading a plan on a tablet" width="100%"> | <img src="docs/images/tablet-ebraico.jpg" alt="Genesis 1 on a tablet with the Hebrew text" width="100%"> | <img src="docs/images/tablet-pannello.jpg" alt="Groups in the panel on a tablet" width="100%"> |
 
-<img src="docs/images/computer-oggi.jpg" alt="Today page on desktop" width="100%">
+<img src="docs/images/computer-oggi.jpg" alt="Today page on desktop with plans side by side" width="100%">
+
+<img src="docs/images/computer-piano.jpg" alt="A day of a plan on desktop, as seen by the leader" width="100%">
 
 ## Leading: roles and panel
 
@@ -156,6 +158,14 @@ Someone can be a **member of one Life and the leader of another**: their powers 
 **A page for each member.** From their phone, leaders see where each person is in the Life's plans, correct a name, give a new password to someone who forgot it, choose who is in training and delete an account created by mistake.
 
 This covers only the members of their own Life. Personal plans don't appear: they stay private from leaders too.
+
+</td></tr></table>
+
+<table><tr><td width="30%"><img src="docs/images/leader-piano.jpg" alt="List of how people are doing in a plan" width="100%"></td><td valign="top">
+
+**How they are doing.** Inside each Life plan the leader opens the list of people: how many days they have read, who has read today and who is behind, with those who need it most at the top. Supervisors and admins see it for every Life.
+
+In Life plans members only see how many have already read, without names: it is there to encourage, not to compare.
 
 </td></tr></table>
 
@@ -196,7 +206,7 @@ flowchart LR
   F --> A
 ```
 
-**In numbers:** about 11,900 lines of TypeScript · 50 database schema changes · over 500 checks on permissions and rules · 121 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
+**In numbers:** about 13,300 lines of TypeScript · 51 database schema changes · over 500 checks on permissions and rules · 126 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
 
 📐 **[Engineering decisions](docs/engineering.md)**: the problems, the alternatives, what I chose and what it cost.
 
