@@ -149,11 +149,11 @@ Non è la versione del telefono allargata. Su tablet il testo e il pannello di s
 | Report dell'anno | | | ✓ | ✓ |
 | Nominare admin e azzerare i dati di un Life | | | | ✓ |
 
-Una persona può essere **membro di un Life e leader di un altro**: i poteri valgono solo nel gruppo che guida. Chi si prepara a guidare può essere **leader in formazione**: aggiunge persone e avvia i piani del suo gruppo, ma non vede chi legge e chi è indietro.
+Una persona può essere **membro di un Life e leader di un altro**: i poteri valgono solo nel gruppo che guida. Chi si prepara a guidare può essere **leader in formazione**: aggiunge persone e avvia i piani del suo gruppo, ma non vede chi legge e chi è indietro. Lo sceglie il leader del Life.
 
 <table><tr><td width="30%"><img src="docs/images/leader-persona.jpg" alt="Scheda di un ragazzo vista dal suo leader" width="100%"></td><td valign="top">
 
-**La scheda di ogni ragazzo.** Dal telefono il leader vede a che punto è nei piani del Life, corregge il nome, dà una password nuova a chi l'ha dimenticata e cancella un account creato per sbaglio.
+**La scheda di ogni ragazzo.** Dal telefono il leader vede a che punto è nei piani del Life, corregge il nome, dà una password nuova a chi l'ha dimenticata, sceglie chi è in formazione e cancella un account creato per sbaglio.
 
 Vale solo per i ragazzi del suo Life. I piani personali non compaiono: restano privati anche per lui.
 
@@ -196,7 +196,7 @@ flowchart LR
   F --> A
 ```
 
-**In numeri:** circa 11.900 righe di TypeScript · 45 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 121 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
+**In numeri:** circa 11.900 righe di TypeScript · 46 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 121 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
 
 📐 **[Le decisioni di ingegneria](docs/ingegneria.md)**: i problemi incontrati, le alternative, cosa ho scelto e cosa è costato.
 
