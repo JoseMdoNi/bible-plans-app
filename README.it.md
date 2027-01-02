@@ -77,7 +77,7 @@ Ci sono **45 piani già pronti per i gruppi**, 35 personali e uno per leggere tu
 | **Annuale** | Life o da soli | Tutta la Bibbia in 365 giorni |
 | **Welcome** | Chi arriva per la prima volta | 5 giorni, con un link e senza account |
 
-Un piano si crea in quattro passi: con chi, quale, con che ritmo, da quando. Il giorno di inizio si sceglie sempre, anche da soli: oggi o più avanti. **Tutto il Life** lo avvia il leader. **Un gruppo** lo crea chiunque, invitando le persone che vuole, anche con un link. **Da solo** può iniziarlo chiunque in ogni momento. Si possono seguire più piani insieme, anche con tutto il Life: per esempio l'annuale e un libro. Il leader può mettere in pausa ogni piano del Life.
+Un piano si crea in quattro passi: con chi, quale, con che ritmo, da quando. Il giorno di inizio si sceglie sempre, anche da soli: oggi o più avanti. **Tutto il Life** lo avvia il leader. **Un gruppo** lo crea chiunque, invitando le persone che vuole, anche con un link. **Da solo** può iniziarlo chiunque in ogni momento. Si possono seguire tutti i piani che si vogliono insieme, da soli o con tutto il Life: per esempio l'annuale e un libro. Il leader può mettere in pausa ogni piano del Life.
 
 **Normale o intenso.** Ognuno dei 45 piani ha due versioni. La schermata di scelta le mette a confronto: quanti giorni, quanti capitoli e minuti al giorno, la data di fine e il calendario. Il Pentateuco, per esempio, dura 90 giorni in versione normale e 50 in quella intensa. Con 18 piani intensi si legge tutta la Bibbia in 298 giorni.
 
@@ -196,7 +196,7 @@ flowchart LR
   F --> A
 ```
 
-**In numeri:** circa 11.900 righe di TypeScript · 46 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 121 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
+**In numeri:** circa 11.900 righe di TypeScript · 47 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 121 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
 
 📐 **[Le decisioni di ingegneria](docs/ingegneria.md)**: i problemi incontrati, le alternative, cosa ho scelto e cosa è costato.
 
