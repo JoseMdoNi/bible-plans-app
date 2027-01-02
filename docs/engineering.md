@@ -108,7 +108,7 @@ In the panel, one list of items produces the bottom bar on phones and tablets an
 
 | Check | What it protects |
 |---|---|
-| **Over 400 database checks** | Permissions of every role, day calculation, stamps, achievements and notifications |
+| **Over 500 database checks** | Permissions of every role, day calculation, stamps, achievements and notifications |
 | **121 code tests** | Readings, Bible texts, accounts, translations, reports and database failures |
 | **TypeScript and linting** | Mistakes visible before release |
 | **On-screen checks** | Pages at several widths, with invented people |
