@@ -74,7 +74,7 @@ There are **45 ready-made group plans**, 35 personal ones and one that covers th
 | **By book** | Life, group or alone | 29 journeys joining related books: Luke and Acts, or Daniel and Revelation |
 | **By theme** | Life, group or alone | 16 journeys: the Gospels in chronological order, the parables, the story of Joseph, leading like Jesus |
 | **Personal** | Alone, in private | 35 journeys in 8 areas: work, emotions, identity, relationships, faith and more |
-| **Yearly** | Life or alone | The whole Bible in 365 days |
+| **Yearly** | Life, group or alone | The whole Bible in 365 days |
 | **Welcome** | First-time visitors | 5 days, through a link and without an account |
 
 Creating a plan takes four steps: with whom, which one, at what pace, starting when. You always choose the start day, even for a plan on your own: today or later. **The whole Life** is started by its leader. **A group** can be created by anyone, inviting whoever they like, also with a link. **Alone** is open to everyone at any time. You can follow as many plans at once as you like, alone or as a whole Life: the yearly plan and a book, for example. The leader can pause any of the Life's plans.
@@ -196,7 +196,7 @@ flowchart LR
   F --> A
 ```
 
-**In numbers:** about 11,900 lines of TypeScript · 47 database schema changes · over 400 checks on permissions and rules · 121 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
+**In numbers:** about 11,900 lines of TypeScript · 48 database schema changes · over 400 checks on permissions and rules · 121 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
 
 📐 **[Engineering decisions](docs/engineering.md)**: the problems, the alternatives, what I chose and what it cost.
 

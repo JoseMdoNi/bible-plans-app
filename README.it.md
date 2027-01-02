@@ -74,7 +74,7 @@ Ci sono **45 piani già pronti per i gruppi**, 35 personali e uno per leggere tu
 | **Per libri** | Life, gruppo o da soli | 29 percorsi che uniscono libri collegati: Luca e Atti, oppure Daniele e Apocalisse |
 | **A tema** | Life, gruppo o da soli | 16 percorsi: i Vangeli in ordine cronologico, le parabole, la storia di Giuseppe, guidare come Gesù |
 | **Personali** | Da soli, in privato | 35 percorsi in 8 aree: lavoro, emozioni, identità, relazioni, fede e altro |
-| **Annuale** | Life o da soli | Tutta la Bibbia in 365 giorni |
+| **Annuale** | Life, gruppo o da soli | Tutta la Bibbia in 365 giorni |
 | **Welcome** | Chi arriva per la prima volta | 5 giorni, con un link e senza account |
 
 Un piano si crea in quattro passi: con chi, quale, con che ritmo, da quando. Il giorno di inizio si sceglie sempre, anche da soli: oggi o più avanti. **Tutto il Life** lo avvia il leader. **Un gruppo** lo crea chiunque, invitando le persone che vuole, anche con un link. **Da solo** può iniziarlo chiunque in ogni momento. Si possono seguire tutti i piani che si vogliono insieme, da soli o con tutto il Life: per esempio l'annuale e un libro. Il leader può mettere in pausa ogni piano del Life.
@@ -196,7 +196,7 @@ flowchart LR
   F --> A
 ```
 
-**In numeri:** circa 11.900 righe di TypeScript · 47 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 121 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
+**In numeri:** circa 11.900 righe di TypeScript · 48 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 121 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
 
 📐 **[Le decisioni di ingegneria](docs/ingegneria.md)**: i problemi incontrati, le alternative, cosa ho scelto e cosa è costato.
 
