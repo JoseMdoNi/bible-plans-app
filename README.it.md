@@ -54,7 +54,7 @@ Ho ideato il progetto e l'ho guidato dalla prima idea alla pubblicazione: regole
 
 - **Oggi** mostra la lettura del giorno, il tempo che serve e i giorni di fila.
 - **Le frecce seguono il piano.** Se oggi si legge 1 Pietro 2, poi Matteo 14:28-33, un tocco porta da un brano all'altro. Di ogni brano si vedono solo i versetti previsti, e il capitolo intero resta a un tocco. I brani finiti restano segnati come letti: se ti fermi a metà, riprendi da dove eri, anche da un altro dispositivo.
-- **In fondo alla lettura** il giorno si segna da solo come letto e Lo Yous festeggia: mostra timbri e obiettivi appena presi e, se sei indietro, propone il giorno da recuperare.
+- **In fondo alla lettura** il giorno si segna da solo come letto e Lo Yous festeggia: mostra timbri e obiettivi appena presi e, se sei indietro, propone il giorno da recuperare. Nei piani con altri, subito sotto ci sono i commenti del giorno.
 - Sotto ogni lettura si scrive un **commento**, si risponde e si reagisce con "Amen". Nei piani del Life lo vede solo il gruppo.
 - Su ogni versetto si può **colorare, scrivere una nota, salvare, copiare o confrontare**. Note e colori li vede solo chi li scrive.
 - I **promemoria** arrivano all'ora scelta: al massimo tre al giorno e mai di notte.

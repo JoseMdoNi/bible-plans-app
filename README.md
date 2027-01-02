@@ -54,7 +54,7 @@ I came up with the project and led it from the first idea to release: product ru
 
 - **Today** shows the daily reading, the time it takes and your streak.
 - **The arrows follow the plan.** If today is 1 Peter 2, then Matthew 14:28-33, one tap takes you from one passage to the next. You see only the verses set for the day, with the whole chapter one tap away. Finished passages stay marked as read: if you stop halfway, you pick up where you left off, even on another device.
-- **At the end of the reading** the day is marked as read and Lo Yous celebrates: it shows the stamps and achievements you just earned and, if you are behind, offers the day to catch up on.
+- **At the end of the reading** the day is marked as read and Lo Yous celebrates: it shows the stamps and achievements you just earned and, if you are behind, offers the day to catch up on. In shared plans, the day's comments are right below.
 - Under each reading people **comment**, reply and react with "Amen". In a Life plan, only the group sees it.
 - Any verse can be **highlighted, annotated, saved, copied or compared**. Notes and highlights are visible only to their author.
 - **Reminders** arrive at the time you choose: at most three a day, never at night.
