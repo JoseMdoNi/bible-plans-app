@@ -109,7 +109,7 @@ Nel pannello lo stesso elenco di voci crea la barra in basso su telefono e table
 | Controllo | Cosa protegge |
 |---|---|
 | **Oltre 400 controlli sul database** | Permessi di ogni ruolo, calcolo dei giorni, timbri, obiettivi e notifiche |
-| **117 test sul codice** | Letture, testi biblici, account, traduzioni, report e guasti del database |
+| **121 test sul codice** | Letture, testi biblici, account, traduzioni, report e guasti del database |
 | **TypeScript e controllo dello stile** | Errori visibili prima di pubblicare |
 | **Prove su schermo** | Le pagine a più larghezze, con persone inventate |
 

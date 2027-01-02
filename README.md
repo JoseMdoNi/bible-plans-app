@@ -48,10 +48,17 @@ I came up with the project and led it from the first idea to release: product ru
 |:---:|:---:|:---:|
 | <img src="docs/images/oggi.jpg" alt="Today page with the daily reading" width="250"> | <img src="docs/images/giorno.jpg" alt="Daily reading with group comments" width="250"> | <img src="docs/images/versetto.jpg" alt="Verse tools: colours, note, save, copy, compare" width="250"> |
 
+| Just today's verses | The end of the reading |
+|:---:|:---:|
+| <img src="docs/images/lettura-breve.jpg" alt="Reading Mark 2:1-12 with only the day's verses" width="250"> | <img src="docs/images/fine-lettura.jpg" alt="Lo Yous celebrates the end of a plan with the new stamp and achievements" width="250"> |
+
 - **Today** shows the daily reading, the time it takes and your streak.
+- **The arrows follow the plan.** If today is 1 Peter 2, then Matthew 14:28-33, one tap takes you from one passage to the next. You see only the verses set for the day, with the whole chapter one tap away.
+- **At the end of the reading** the day is marked as read and Lo Yous celebrates: it shows the stamps and achievements you just earned and, if you are behind, offers the day to catch up on.
 - Under each reading people **comment**, reply and react with "Amen". In a Life plan, only the group sees it.
 - Any verse can be **highlighted, annotated, saved, copied or compared**. Notes and highlights are visible only to their author.
 - **Reminders** arrive at the time you choose: at most three a day, never at night.
+- Everyone picks **the name they go by** in the app; leaders always see the full name too.
 - The app is in **Italian and English**.
 
 ## Plans
@@ -137,11 +144,20 @@ It is not a stretched phone screen. On tablets the text and the study panel sit 
 | Start and pause the Life's plan | | ✓ | ✓ | ✓ |
 | See who has fallen behind | | own Life | all | all |
 | Create accounts | | own Life | ✓ | ✓ |
+| Change names and passwords, delete an account | | members of own Life | ✓ | ✓ |
 | Manage people, groups, reports and newcomers | | | ✓ | ✓ |
 | Yearly report | | | ✓ | ✓ |
 | Appoint admins and reset a Life's data | | | | ✓ |
 
 Someone can be a **member of one Life and the leader of another**: their powers apply only in the group they lead. Someone preparing to lead can be a **leader in training**: they add people and start plans for their group, but can't see who reads or who is behind.
+
+<table><tr><td width="30%"><img src="docs/images/leader-persona.jpg" alt="A member's page as seen by their leader" width="100%"></td><td valign="top">
+
+**A page for each member.** From their phone, leaders see where each person is in the Life's plans, correct a name, give a new password to someone who forgot it and delete an account created by mistake.
+
+This covers only the members of their own Life. Personal plans don't appear: they stay private from leaders too.
+
+</td></tr></table>
 
 **Home.** First what needs doing, then the most common actions and how reading is going.
 
@@ -180,7 +196,7 @@ flowchart LR
   F --> A
 ```
 
-**In numbers:** about 11,900 lines of TypeScript · 44 database schema changes · over 400 checks on permissions and rules · 117 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
+**In numbers:** about 11,900 lines of TypeScript · 45 database schema changes · over 400 checks on permissions and rules · 121 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
 
 📐 **[Engineering decisions](docs/engineering.md)**: the problems, the alternatives, what I chose and what it cost.
 

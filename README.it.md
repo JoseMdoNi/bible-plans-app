@@ -48,10 +48,17 @@ Ho ideato il progetto e l'ho guidato dalla prima idea alla pubblicazione: regole
 |:---:|:---:|:---:|
 | <img src="docs/images/oggi.jpg" alt="Pagina Oggi con la lettura del giorno" width="250"> | <img src="docs/images/giorno.jpg" alt="Lettura del giorno con i commenti del gruppo" width="250"> | <img src="docs/images/versetto.jpg" alt="Strumenti su un versetto: colori, nota, salva, copia, confronta" width="250"> |
 
+| Solo i versetti di oggi | La fine della lettura |
+|:---:|:---:|
+| <img src="docs/images/lettura-breve.jpg" alt="Lettura di Marco 2:1-12 con i soli versetti del giorno" width="250"> | <img src="docs/images/fine-lettura.jpg" alt="Lo Yous festeggia la fine del piano con il timbro e gli obiettivi nuovi" width="250"> |
+
 - **Oggi** mostra la lettura del giorno, il tempo che serve e i giorni di fila.
+- **Le frecce seguono il piano.** Se oggi si legge 1 Pietro 2, poi Matteo 14:28-33, un tocco porta da un brano all'altro. Di ogni brano si vedono solo i versetti previsti, e il capitolo intero resta a un tocco.
+- **In fondo alla lettura** il giorno si segna da solo come letto e Lo Yous festeggia: mostra timbri e obiettivi appena presi e, se sei indietro, propone il giorno da recuperare.
 - Sotto ogni lettura si scrive un **commento**, si risponde e si reagisce con "Amen". Nei piani del Life lo vede solo il gruppo.
 - Su ogni versetto si può **colorare, scrivere una nota, salvare, copiare o confrontare**. Note e colori li vede solo chi li scrive.
 - I **promemoria** arrivano all'ora scelta: al massimo tre al giorno e mai di notte.
+- Nell'app ognuno sceglie **il nome con cui farsi chiamare**; chi guida vede sempre anche nome e cognome.
 - L'app è in **italiano e inglese**.
 
 ## I piani
@@ -137,11 +144,20 @@ Non è la versione del telefono allargata. Su tablet il testo e il pannello di s
 | Avviare e mettere in pausa il piano del Life | | ✓ | ✓ | ✓ |
 | Vedere chi è rimasto indietro | | nel suo Life | in tutti | in tutti |
 | Creare account | | nel suo Life | ✓ | ✓ |
+| Cambiare nome e password, cancellare un account | | ai ragazzi del suo Life | ✓ | ✓ |
 | Gestire persone, Life, segnalazioni e nuovi arrivati | | | ✓ | ✓ |
 | Report dell'anno | | | ✓ | ✓ |
 | Nominare admin e azzerare i dati di un Life | | | | ✓ |
 
 Una persona può essere **membro di un Life e leader di un altro**: i poteri valgono solo nel gruppo che guida. Chi si prepara a guidare può essere **leader in formazione**: aggiunge persone e avvia i piani del suo gruppo, ma non vede chi legge e chi è indietro.
+
+<table><tr><td width="30%"><img src="docs/images/leader-persona.jpg" alt="Scheda di un ragazzo vista dal suo leader" width="100%"></td><td valign="top">
+
+**La scheda di ogni ragazzo.** Dal telefono il leader vede a che punto è nei piani del Life, corregge il nome, dà una password nuova a chi l'ha dimenticata e cancella un account creato per sbaglio.
+
+Vale solo per i ragazzi del suo Life. I piani personali non compaiono: restano privati anche per lui.
+
+</td></tr></table>
 
 **Inizio.** Prima le cose da fare, poi le azioni più usate e l'andamento della lettura.
 
@@ -180,7 +196,7 @@ flowchart LR
   F --> A
 ```
 
-**In numeri:** circa 11.900 righe di TypeScript · 44 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 117 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
+**In numeri:** circa 11.900 righe di TypeScript · 45 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 121 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
 
 📐 **[Le decisioni di ingegneria](docs/ingegneria.md)**: i problemi incontrati, le alternative, cosa ho scelto e cosa è costato.
 
