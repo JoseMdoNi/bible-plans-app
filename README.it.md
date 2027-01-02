@@ -53,7 +53,7 @@ Ho ideato il progetto e l'ho guidato dalla prima idea alla pubblicazione: regole
 | <img src="docs/images/lettura-breve.jpg" alt="Lettura di Marco 2:1-12 con i soli versetti del giorno" width="250"> | <img src="docs/images/fine-lettura.jpg" alt="Lo Yous festeggia la fine del piano con il timbro e gli obiettivi nuovi" width="250"> |
 
 - **Oggi** mostra la lettura del giorno, il tempo che serve e i giorni di fila.
-- **Le frecce seguono il piano.** Se oggi si legge 1 Pietro 2, poi Matteo 14:28-33, un tocco porta da un brano all'altro. Di ogni brano si vedono solo i versetti previsti, e il capitolo intero resta a un tocco.
+- **Le frecce seguono il piano.** Se oggi si legge 1 Pietro 2, poi Matteo 14:28-33, un tocco porta da un brano all'altro. Di ogni brano si vedono solo i versetti previsti, e il capitolo intero resta a un tocco. I brani finiti restano segnati come letti: se ti fermi a metà, riprendi da dove eri, anche da un altro dispositivo.
 - **In fondo alla lettura** il giorno si segna da solo come letto e Lo Yous festeggia: mostra timbri e obiettivi appena presi e, se sei indietro, propone il giorno da recuperare.
 - Sotto ogni lettura si scrive un **commento**, si risponde e si reagisce con "Amen". Nei piani del Life lo vede solo il gruppo.
 - Su ogni versetto si può **colorare, scrivere una nota, salvare, copiare o confrontare**. Note e colori li vede solo chi li scrive.
@@ -196,7 +196,7 @@ flowchart LR
   F --> A
 ```
 
-**In numeri:** circa 11.900 righe di TypeScript · 49 modifiche allo schema del database · oltre 500 controlli sui permessi e sulle regole · 121 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
+**In numeri:** circa 11.900 righe di TypeScript · 50 modifiche allo schema del database · oltre 500 controlli sui permessi e sulle regole · 121 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
 
 📐 **[Le decisioni di ingegneria](docs/ingegneria.md)**: i problemi incontrati, le alternative, cosa ho scelto e cosa è costato.
 

@@ -53,7 +53,7 @@ I came up with the project and led it from the first idea to release: product ru
 | <img src="docs/images/lettura-breve.jpg" alt="Reading Mark 2:1-12 with only the day's verses" width="250"> | <img src="docs/images/fine-lettura.jpg" alt="Lo Yous celebrates the end of a plan with the new stamp and achievements" width="250"> |
 
 - **Today** shows the daily reading, the time it takes and your streak.
-- **The arrows follow the plan.** If today is 1 Peter 2, then Matthew 14:28-33, one tap takes you from one passage to the next. You see only the verses set for the day, with the whole chapter one tap away.
+- **The arrows follow the plan.** If today is 1 Peter 2, then Matthew 14:28-33, one tap takes you from one passage to the next. You see only the verses set for the day, with the whole chapter one tap away. Finished passages stay marked as read: if you stop halfway, you pick up where you left off, even on another device.
 - **At the end of the reading** the day is marked as read and Lo Yous celebrates: it shows the stamps and achievements you just earned and, if you are behind, offers the day to catch up on.
 - Under each reading people **comment**, reply and react with "Amen". In a Life plan, only the group sees it.
 - Any verse can be **highlighted, annotated, saved, copied or compared**. Notes and highlights are visible only to their author.
@@ -196,7 +196,7 @@ flowchart LR
   F --> A
 ```
 
-**In numbers:** about 11,900 lines of TypeScript · 49 database schema changes · over 500 checks on permissions and rules · 121 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
+**In numbers:** about 11,900 lines of TypeScript · 50 database schema changes · over 500 checks on permissions and rules · 121 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
 
 📐 **[Engineering decisions](docs/engineering.md)**: the problems, the alternatives, what I chose and what it cost.
 
