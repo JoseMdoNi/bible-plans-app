@@ -58,7 +58,7 @@ Ho ideato il progetto e l'ho guidato dalla prima idea alla pubblicazione: regole
 - Sotto ogni lettura si scrive un **commento**, si risponde e si reagisce con "Amen". Nei piani del Life lo vede solo il gruppo.
 - Su ogni versetto si può **colorare, scrivere una nota, salvare, copiare o confrontare**. Note e colori li vede solo chi li scrive.
 - I **promemoria** arrivano all'ora scelta: al massimo tre al giorno e mai di notte.
-- Nell'app ognuno sceglie **il nome con cui farsi chiamare**; chi guida vede sempre anche nome e cognome.
+- Al primo accesso ognuno sceglie **il nome o il soprannome con cui farsi chiamare**; chi guida vede sempre anche nome e cognome.
 - L'app è in **italiano e inglese**.
 
 ## I piani

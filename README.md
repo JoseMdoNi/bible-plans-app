@@ -58,7 +58,7 @@ I came up with the project and led it from the first idea to release: product ru
 - Under each reading people **comment**, reply and react with "Amen". In a Life plan, only the group sees it.
 - Any verse can be **highlighted, annotated, saved, copied or compared**. Notes and highlights are visible only to their author.
 - **Reminders** arrive at the time you choose: at most three a day, never at night.
-- Everyone picks **the name they go by** in the app; leaders always see the full name too.
+- On first login everyone picks **the name or nickname they go by**; leaders always see the full name too.
 - The app is in **Italian and English**.
 
 ## Plans
